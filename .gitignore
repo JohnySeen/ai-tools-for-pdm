@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+boris.sqlite
+boris.sqlite-journal
+boris.sqlite-wal
+boris.sqlite-shm
